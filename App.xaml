@@ -1,0 +1,11 @@
+﻿<Application x:Class="CMS_StreetFood.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:CMS_StreetFood"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <Style x:Key="MontserratFont">
+            <Setter Property="TextElement.FontFamily" Value="/Fonts/#Montserrat"></Setter>
+        </Style>
+    </Application.Resources>
+</Application>
